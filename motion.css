@@ -1,6 +1,6 @@
 /* Small, responsive interactions; all movement is optional. */
 button, .tool-shortcut, .themes-tab, .learning-nav a,
-.footer-columns a, .announcement a, .tool-card, .theme-card, .answer-option {
+.footer-nav a, .announcement a, .tool-card, .theme-card, .answer-option {
   transition: transform 180ms cubic-bezier(.2,.75,.3,1),
     background-color 180ms ease, color 180ms ease,
     border-color 180ms ease, box-shadow 180ms ease;
@@ -8,7 +8,7 @@ button, .tool-shortcut, .themes-tab, .learning-nav a,
 
 @media (hover: hover) and (pointer: fine) {
   button:enabled:not(.flashcard):hover, .tool-shortcut:hover, .themes-tab:hover,
-  .learning-nav a:hover, .footer-columns a:hover, .announcement a:hover {
+  .learning-nav a:hover, .footer-nav a:hover, .announcement a:hover {
     transform: translateY(-2px);
     box-shadow: 0 5px 12px color-mix(in srgb, var(--brand) 12%, transparent);
   }
@@ -87,7 +87,7 @@ dialog[open] { animation: feedback-in 160ms ease-out; }
   button:hover, button:active, .tool-shortcut:hover, .tool-shortcut:active,
   .themes-tab:hover, .themes-tab:active, .tool-card:hover, .tool-card:active,
   .theme-card:hover, .theme-card:active, .learning-nav a:hover,
-  .learning-nav a:active, .footer-columns a:hover, .announcement a:hover,
+  .learning-nav a:active, .footer-nav a:hover, .announcement a:hover,
   .answer-option:hover {
     transform: none !important;
   }

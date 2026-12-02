@@ -58,5 +58,12 @@ h1, h2, h3, h4, h5, h6, .theme-name, .empty h2 {
   color: var(--brand);
 }
 
+/* Use the reading face for questions and guided-lesson titles. */
+.study-question, .guided-lesson :is(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--font-body);
+  font-weight: 400;
+  letter-spacing: normal;
+}
+
 .font-credit { margin: 10px 0; text-align: center; color: var(--muted); font-size: 0.875rem; }
 .font-credit a { text-decoration: underline; text-underline-offset: 3px; }

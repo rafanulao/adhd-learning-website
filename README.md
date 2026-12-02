@@ -15,6 +15,7 @@ Open http://127.0.0.1:5173. Hash routes work with any static server, without rew
 ## Implemented
 
 - Responsive nine-tool home grid and individual tool pages
+- Theme-colored SVG icons from `assets/Icons/` and `assets/Icons 2/`, shared by tool cards, activity headings, learning navigation, and empty states
 - A Themes tab with Pink & Lime, Indigo & Sky, and Black & White palettes, plus a dismissible announcement
 - Locally saved tasks, editing, custom nested steps, completion filters, undo/redo, and clearing completed tasks
 - JSON backup import (adds to the current list), JSON and Markdown exports

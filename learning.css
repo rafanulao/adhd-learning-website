@@ -20,10 +20,9 @@
 .lecture-button>span{min-width:0}
 .lecture-title{display:block;overflow-wrap:anywhere}
 .lecture-button small{display:block;margin-top:5px;font-size:13px;color:var(--muted)}
-.lecture-icon{flex-shrink:0;width:18px;height:22px;margin-top:2px;color:var(--brand)}
+.lecture-icon{flex-shrink:0;width:18px;height:22px;margin-top:2px;color:var(--icon-color)}
 .lecture-button[aria-current]{border-left-color:var(--brand);background:var(--pink);color:var(--pink-ink)}
 .lecture-button[aria-current] small{color:inherit}
-.lecture-button[aria-current] .lecture-icon{color:inherit}
 .reading-content{min-width:0}
 .reading-document-heading{min-width:0;flex:1}
 .reading-document-heading h2{font-family:var(--font-body);font-size:24px;line-height:1.35;letter-spacing:normal;margin:0;overflow-wrap:anywhere}
@@ -31,3 +30,6 @@
 @media(max-width:1000px){.reading-layout{grid-template-columns:240px minmax(0,1fr);gap:20px}.reading-sidebar{padding:14px}.reading-document-heading h2{font-size:22px}}
 @media(max-width:800px){.reading-layout{grid-template-columns:1fr}.reading-sidebar{position:static}.reading-sidebar nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.lecture-button{height:100%;font-size:14px;padding:12px 8px}.reading-sidebar h2{margin-bottom:12px}.reading-document-heading h2{font-size:21px}}
 @media(max-width:580px){.reading-sidebar nav{grid-template-columns:1fr}.lecture-button{gap:10px}}
+
+.learning-nav a{display:inline-flex;align-items:center;gap:8px}
+.learning-nav .nav-icon{width:18px;height:18px}

@@ -29,7 +29,7 @@ There is no AI API, server, account system, payment, or cross-device sync. Tool 
 
 ## Change the placeholders
 
-Edit `branding.js` for the name, tagline, and logo path. The supplied `assets/LittleSteps-LOGO.svg` is used as the favicon; `assets/little-steps-header.svg` preserves its artwork with empty canvas trimmed for the header. Tool definitions and demo handlers live in `app.js`; design tokens and responsive styles are in `styles.css`.
+Edit `branding.js` for the name, tagline, and logo path. The supplied `assets/LittleSteps-LOGO.svg` provides the artwork for theme-colored favicons in `assets/favicons/`; `assets/little-steps-header.svg` preserves its artwork with empty canvas trimmed for the header. Tool definitions and demo handlers live in `app.js`; design tokens and responsive styles are in `styles.css`.
 
 Reference: https://goblin.tools/. This project is independent and does not reuse its logo or proprietary backend.
 
@@ -39,7 +39,8 @@ The home page now centers a five-section polymer course and education tools. Jud
 
 - `learning.js`: curated lesson content, browser speech, interactive chain and DP models, section progress, highlights, notebook, custom flashcards, confidence capture, question feedback, and retry of missed questions.
 - `learning.css`: responsive learning layouts using the existing pink/green palette.
-- `assets/polymer-synthesis.pdf`: supplied eight-page source, available through page-specific links and a reader.
+- Course reading includes Polymer Synthesis (8 pages), Solar Energy Conversion to Solar Fuels (11 pages), Nanotechnology for Renewable Energy (10 pages), and Biomaterials (17 pages). Select a lecture in the reader or open its PDF in a new tab. The selected lecture saves in this browser.
+- `assets/polymer-synthesis.pdf` and `assets/lectures/`: supplied original PDFs, preserved unchanged. The guided lesson, notebook source links, flashcards, and practice content continue to cover Polymer Synthesis.
 - Instructor demo: selects learning objectives for a sample assignment in this browser only. It does not enroll students or sync with an LMS.
 
 Notes are made on the guided lesson text, not inside the original PDF. The five-question bank and sample flashcards are curated, not AI-generated at runtime. Retry targets missed questions; this is not a full adaptive difficulty engine. Browser speech playback depends on installed voices. The handout references supplementary video but no video files were supplied. The separate Canvas presentation mentioned in the brief was not provided or used.

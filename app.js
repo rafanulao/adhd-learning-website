@@ -40,6 +40,7 @@ function setTheme(id,save=true) {
  currentTheme=theme.id;
  document.documentElement.dataset.theme=theme.id;
  $('meta[name="theme-color"]').content=theme.background;
+ $('link[rel="icon"]').href=`assets/favicons/${theme.id}.svg`;
  document.querySelectorAll('[name="theme"]').forEach(input=>{input.checked=input.value===theme.id;});
  if($('#theme-status'))$('#theme-status').textContent=`${theme.name} is your current theme.`;
  if(save)writeStored(themeKey,theme.id);

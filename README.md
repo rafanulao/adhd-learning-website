@@ -22,6 +22,7 @@ Open http://127.0.0.1:5173. Hash routes work with any static server, without rew
 - Local text-replacement, tone-cue, task-extraction, estimate, and decision-worksheet demos
 - Sample leap-year explanation and fried-rice recipe
 - Accessible labels, keyboard focus, modal dialogs, reduced-motion support, safe text rendering
+- Subtle hover/press feedback, flashcard turns, and sideways practice-card transitions. Reduced-motion preferences skip the animations.
 
 ## Prototype boundaries
 

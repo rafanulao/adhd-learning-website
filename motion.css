@@ -1,0 +1,94 @@
+/* Small, responsive interactions; all movement is optional. */
+button, .tool-shortcut, .themes-tab, .learning-nav a,
+.footer-columns a, .announcement a, .tool-card, .theme-card, .answer-option {
+  transition: transform 180ms cubic-bezier(.2,.75,.3,1),
+    background-color 180ms ease, color 180ms ease,
+    border-color 180ms ease, box-shadow 180ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  button:enabled:not(.flashcard):hover, .tool-shortcut:hover, .themes-tab:hover,
+  .learning-nav a:hover, .footer-columns a:hover, .announcement a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px color-mix(in srgb, var(--brand) 12%, transparent);
+  }
+
+  .tool-card:hover, .theme-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px color-mix(in srgb, var(--brand) 12%, transparent);
+  }
+
+  .flashcard:enabled:hover {
+    transform: translateY(-2px) rotate(-.25deg);
+    box-shadow: 0 6px 16px color-mix(in srgb, var(--brand) 10%, transparent);
+  }
+
+  .answer-option:not(:has(input:disabled)):hover {
+    transform: translateX(3px);
+    background: var(--soft);
+  }
+
+  .practice-panel fieldset:disabled .answer-option:hover {
+    transform: none;
+  }
+}
+
+button:enabled:active, .tool-shortcut:active, .themes-tab:active,
+.tool-card:active, .theme-card:active, .learning-nav a:active {
+  transform: translateY(0) scale(.98);
+  box-shadow: none;
+}
+
+/* A quiet card stack underneath the moving question. */
+.card-stage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  overflow: clip;
+  padding: 6px 0 14px;
+}
+
+.flashcard-stage { margin: 14px 0; }
+.practice-stage { max-width: 1000px; margin: 0 auto; }
+
+.card-stage::before, .card-stage::after {
+  content: "";
+  position: absolute;
+  border: 1px solid color-mix(in srgb, var(--brand) 55%, var(--card-bg));
+  border-radius: 10px;
+  background: var(--card-bg);
+  pointer-events: none;
+}
+
+.card-stage::before { inset: 12px 6px 7px; z-index: -1; }
+.card-stage::after { inset: 18px 12px 2px; z-index: -2; }
+.card-stage > .flashcard, .card-stage > .practice-panel {
+  position: relative;
+  margin: 0;
+  transform-origin: center;
+  backface-visibility: hidden;
+}
+
+.feedback { animation: feedback-in 200ms ease-out; }
+dialog[open] { animation: feedback-in 160ms ease-out; }
+
+@keyframes feedback-in {
+  from { opacity: 0; transform: translateY(7px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  button:hover, button:active, .tool-shortcut:hover, .tool-shortcut:active,
+  .themes-tab:hover, .themes-tab:active, .tool-card:hover, .tool-card:active,
+  .theme-card:hover, .theme-card:active, .learning-nav a:hover,
+  .learning-nav a:active, .footer-columns a:hover, .announcement a:hover,
+  .answer-option:hover {
+    transform: none !important;
+  }
+}

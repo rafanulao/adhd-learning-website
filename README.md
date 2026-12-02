@@ -1,6 +1,6 @@
 # Little Steps
 
-An independent Goblin Tools-inspired prototype, built in vanilla HTML, CSS, and JavaScript. “Little Steps” and the sprout mascot are placeholders for future branding.
+An independent Goblin Tools-inspired prototype, built in vanilla HTML, CSS, and JavaScript. Uses the supplied Little Steps logo.
 
 ## Run locally
 
@@ -15,7 +15,7 @@ Open http://127.0.0.1:5173. Hash routes work with any static server, without rew
 ## Implemented
 
 - Responsive nine-tool home grid and individual tool pages
-- Light/dark themes and a dismissible announcement
+- A Themes tab with Pink & Lime, Indigo & Sky, and Black & White palettes, plus a dismissible announcement
 - Locally saved tasks, editing, custom nested steps, completion filters, undo/redo, and clearing completed tasks
 - JSON backup import (adds to the current list), JSON and Markdown exports
 - Focus timer linked to unfinished steps; start/pause/reset/skip/complete
@@ -25,11 +25,11 @@ Open http://127.0.0.1:5173. Hash routes work with any static server, without rew
 
 ## Prototype boundaries
 
-There is no AI API, server, account system, payment, or cross-device sync. Tool pages explicitly describe their local rules or sample-only behavior. Task breakdown uses small editable templates. Timer pauses on leaving the focus page and resets on reload. Tasks/theme persist in localStorage; drafts only live in memory. No external scripts, fonts, or analytics are loaded.
+There is no AI API, server, account system, payment, or cross-device sync. Tool pages explicitly describe their local rules or sample-only behavior. Task breakdown uses small editable templates. Timer pauses on leaving the focus page and resets on reload. Tasks/theme persist in localStorage; drafts only live in memory. No external scripts, font services, or analytics are loaded; font files are served locally.
 
 ## Change the placeholders
 
-Edit `branding.js` for the name, wordmark, tagline, and mascot path. Replace `assets/mascot.svg` for the character. Tool definitions and demo handlers live in `app.js`; design tokens and responsive styles are in `styles.css`.
+Edit `branding.js` for the name, tagline, and logo path. The supplied `assets/LittleSteps-LOGO.svg` is used as the favicon; `assets/little-steps-header.svg` preserves its artwork with empty canvas trimmed for the header. Tool definitions and demo handlers live in `app.js`; design tokens and responsive styles are in `styles.css`.
 
 Reference: https://goblin.tools/. This project is independent and does not reuse its logo or proprietary backend.
 
@@ -54,3 +54,7 @@ Reviewed Norton's public InQuizitive introduction and illustrated student guide,
 ### Verification
 
 Checked JavaScript syntax, assignment selection, saving notes, note-to-card creation, card reveal and self-rating, interactive DP calculation, saved highlights and section restoration, question feedback, and missed-question review in the browser. Checked all six learning routes at 390, 768, and 1920 pixels with no horizontal overflow. Audible voice output is device-dependent and was not independently verified.
+
+## Themes
+
+Open the Themes tab in the header or footer to select Pink & Lime (`#d73b9e` / `#b8c25f`), Indigo & Sky (`#414b9f` / `#8cadcf`), or Black & White. Choices apply to tools and learning pages and persist in `little-steps.theme`. Previous dark-mode preferences start in Indigo & Sky; otherwise Pink & Lime is the default. Clearing local data resets the theme. The interface uses readable tints of the reference colors. Typography is defined in `fonts.css`: self-hosted Sofia Pro Light (300) for reading text, Regular (400) for controls and labels, and Krok Regular for headings and wordmarks. The supplied/downloadable Sofia files are static faces, not the VAR binary. Krok comes from the supplied OnlineWebFonts link; that file is a subset, so unsupported uppercase characters and punctuation fall back to Sofia Pro. The original binary is preserved unchanged. Files, source URLs, original copyright notices, and metadata are recorded in `assets/fonts/sources.json`; the source credit appears in the footer. Synthetic bold and italic are disabled.

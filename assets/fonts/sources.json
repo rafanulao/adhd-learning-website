@@ -1,0 +1,38 @@
+{
+  "fonts": [
+    {
+      "file": "krok-regular.woff2",
+      "family": "Krok",
+      "style": null,
+      "weight": 400,
+      "variable": false,
+      "glyphs": 62,
+      "bytes": 24040,
+      "source": "https://www.onlinewebfonts.com/download/4bbaa4acbf10d35666f7ffbd9b30f5cb",
+      "copyright": "Copyright \u00a9 2018 ParaType Inc., ParaType Ltd. All rights reserved.",
+      "coverage_note": "Original source is a subset. Unencoded uppercase characters and punctuation use the Sofia Pro fallback. Original font binary preserved unchanged."
+    },
+    {
+      "file": "sofia-pro-light.woff2",
+      "family": "Sofia Pro Light",
+      "style": "Regular",
+      "weight": 400,
+      "variable": false,
+      "glyphs": 398,
+      "bytes": 28372,
+      "source": "https://www.onlinewebfonts.com/download/dc6734899329fcbdd770b32dc47059d8",
+      "copyright": "Copyright (c) Olivier Gourvat - Mostardesign Studio, 2012. All rights reserved."
+    },
+    {
+      "file": "sofia-pro-regular.woff2",
+      "family": "Sofia Pro",
+      "style": "Regular",
+      "weight": 400,
+      "variable": false,
+      "glyphs": 398,
+      "bytes": 29084,
+      "source": "https://www.onlinewebfonts.com/download/9e00143409affcb46a1ae58634aa64be",
+      "copyright": "Copyright (c) Olivier Gourvat - Mostardesign Studio, 2012. All rights reserved."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+/* Self-hosted webfonts. Provenance and original copyrights: assets/fonts/sources.json.
+   Sofia Pro downloads are static Light/Regular faces, not the VAR font binary. */
+@font-face {
+  font-family: "Sofia Pro";
+  src: url("assets/fonts/sofia-pro-light.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Sofia Pro";
+  src: url("assets/fonts/sofia-pro-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Krok";
+  src: url("assets/fonts/krok-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --font-body: "Sofia Pro", system-ui, -apple-system, sans-serif;
+  --font-heading: "Krok", "Sofia Pro", system-ui, sans-serif;
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-synthesis: none;
+}
+
+body, button, input, textarea, select {
+  font-family: var(--font-body);
+  font-weight: 400;
+}
+
+/* Light for reading; Regular for controls, labels, and emphasis. */
+p, blockquote, .note-text, #lesson-copy, .theme-description {
+  font-weight: 300;
+}
+
+strong, b, label, legend, summary {
+  font-weight: 400;
+}
+
+h1, h2, h3, h4, h5, h6,
+.brand, .theme-name, .preview-wordmark {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  letter-spacing: normal;
+}
+
+/* Krok headings follow the first color of the active theme. */
+h1, h2, h3, h4, h5, h6, .theme-name, .empty h2 {
+  color: var(--brand);
+}
+
+.font-credit { margin: 10px 0; text-align: center; color: var(--muted); font-size: 0.875rem; }
+.font-credit a { text-decoration: underline; text-underline-offset: 3px; }
